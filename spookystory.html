@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Document</title>
+    <style>
+        body.dark{
+            color: azure;
+            background-color: black;
+
+        }
+        button{
+            display: block;
+            margin: 5px;
+
+        }
+        .textentry{
+            margin-top: 12px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+  <h1>3 a.m bloody mary The basement</h1>
+<p id="story">I wanted to find my friend and he was hiding in the basement</p>
+<button onclick="godark()">Get in the mood to scream</button>
+<div class="textentry">Type your name if you dare to enter the basement of bloddy mary <input type="text" id="name"></div>
+<button onclick="typeandscreamtobloodymary()">Click me if you dare</button>
+<button onclick="finishthestoryifyoudareto()">Tell me what happend</button>
+<audio src="c:\Users\rajbi\Documents\Microsoft.WindowsSoundRecorder_8wekyb3d8bbwe!App\Sound Recordings\Recording.m4a"></audio>
+<script>
+    function typeandscreamtobloodymary(){
+        var person=document.getElementById("name").value 
+        alert("I TOLD YOU NOT TO DO THAT "+person)
+    }
+    function godark(){
+        document.body.className="dark"
+    }
+    function finishthestoryifyoudareto(){
+        document.getElementById("story").innerHTML="So i carefully searched the dam dungeon and i saw AHH there you are "
+    }
+</script>
+
+</body>
+</html>
